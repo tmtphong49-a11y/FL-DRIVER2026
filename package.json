@@ -2,6 +2,7 @@
   "name": "driver-score-system",
   "private": true,
   "version": "1.0.0",
+  "homepage": "https://tmtphong49-a11y.github.io/FL-DRIVER2026",
   "type": "module",
   "scripts": {
     "dev": "vite",
